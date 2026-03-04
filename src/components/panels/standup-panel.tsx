@@ -148,7 +148,7 @@ export function StandupPanel() {
 
   // Format date for display
   const formatDate = (dateStr: string) => {
-    return new Date(dateStr).toLocaleDateString('en-US', {
+    return new Date(dateStr).toLocaleDateString('pt-BR', {
       weekday: 'long',
       year: 'numeric',
       month: 'long',
@@ -158,7 +158,7 @@ export function StandupPanel() {
 
   // Format time for display
   const formatTime = (timestamp: number) => {
-    return new Date(timestamp * 1000).toLocaleTimeString('en-US', {
+    return new Date(timestamp * 1000).toLocaleTimeString('pt-BR', {
       hour: '2-digit',
       minute: '2-digit'
     })

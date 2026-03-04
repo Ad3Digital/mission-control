@@ -7,7 +7,7 @@ export function DigitalClock() {
 
   useEffect(() => {
     const update = () => {
-      setTime(new Date().toLocaleTimeString('en-US', {
+      setTime(new Date().toLocaleTimeString('pt-BR', {
         hour12: false,
         hour: '2-digit',
         minute: '2-digit',

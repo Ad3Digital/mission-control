@@ -6,42 +6,34 @@ export function PromoBanner() {
       <div className="flex items-center gap-2 min-w-0">
         <span className="w-1.5 h-1.5 rounded-full bg-amber-400 shrink-0" />
         <p className="text-xs text-amber-200/90">
-          Built with care by <span className="font-semibold text-amber-100">nyk</span> · available for client and custom AI orchestration work.
+          Construído por <span className="font-semibold text-amber-100">Antônio</span> · disponível para projetos e automações com IA.
         </p>
       </div>
 
       <div className="flex flex-wrap items-center gap-2 md:ml-auto">
         <a
-          href="https://x.com/nyk_builderz"
-          target="_blank"
-          rel="noopener noreferrer"
+          href="#"
           className="text-2xs font-medium text-amber-100 hover:text-white px-2 py-1 rounded border border-amber-300/30 hover:border-amber-200/50 transition-colors"
         >
-          Hire nyk
+          Contratar Antônio (em breve)
         </a>
         <a
-          href="https://github.com/0xNyk"
-          target="_blank"
-          rel="noopener noreferrer"
+          href="#"
           className="text-2xs font-medium text-amber-200 hover:text-amber-100 px-2 py-1 rounded border border-amber-500/20 hover:border-amber-400/40 transition-colors"
         >
-          Follow nyk
+          Contato (em breve)
         </a>
         <a
-          href="https://dictx.splitlabs.io"
-          target="_blank"
-          rel="noopener noreferrer"
+          href="#"
           className="text-2xs font-medium text-amber-200 hover:text-amber-100 px-2 py-1 rounded border border-amber-500/20 hover:border-amber-400/40 transition-colors"
         >
-          DictX (Upcoming)
+          Portfólio (em breve)
         </a>
         <a
-          href="https://x.com/nyk_builderz/status/2029007663011643498?s=20"
-          target="_blank"
-          rel="noopener noreferrer"
+          href="#"
           className="text-2xs font-medium text-amber-200 hover:text-amber-100 px-2 py-1 rounded border border-amber-500/20 hover:border-amber-400/40 transition-colors"
         >
-          Flight Deck Pro (Upcoming)
+          Formulário de contratação (em breve)
         </a>
       </div>
     </div>
